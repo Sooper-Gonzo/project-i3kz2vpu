@@ -3,8 +3,7 @@
 <!-- docs:deployment:fdbd708e -->
 ## Deployment
 
-A deployment should start from a tagged and tested revision.
+The process below describes the usual rollout for project-i3kz2vpu.
 
-- Apply configuration changes before restarting the service.
-- Build the artifact from the tagged revision.
+- Record the deployment in the change log.
 <!-- /docs:deployment:fdbd708e -->
